@@ -1,0 +1,19 @@
+// Collection: users
+// Indexes:
+//   - unique: email
+{
+  _id: ObjectId,
+  email: "dana@example.com",            // unique, trimmed and lowercased
+  display_name: "Dana K",
+  avatar_url: null,                     // optional
+  preferred_locale: "en",               // en | he; used for email links
+  is_admin: false,
+  email_verified: false,
+  status: "active",                     // active | inactive | suspended | deleted
+  failed_login_attempts: 0,
+  locked_until: null,                   // ISODate; set after repeated failed logins
+  password_changed_at: null,            // ISODate
+  last_login_at: null,                  // ISODate
+  created_at: ISODate,
+  updated_at: ISODate
+}

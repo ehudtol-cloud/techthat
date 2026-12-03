@@ -1,0 +1,287 @@
+{
+  "header": {
+    "siteName": "TechThat",
+    "searchPlaceholder": "Search apps",
+    "signIn": "Sign in",
+    "register": "Register",
+    "account": "Account",
+    "admin": "Admin",
+    "signOut": "Sign out",
+    "myApps": "My apps",
+    "greeting": "Hello, <userName>{name}</userName>",
+    "pendingApps": "{count, plural, one {# app} other {# apps}} waiting for approval"
+  },
+  "myApps": {
+    "title": "My apps",
+    "subtitle": "Apps you built. New apps appear publicly after an admin approves them.",
+    "countLabel": "{count} of {max} apps",
+    "addNew": "Add app",
+    "limitReached": "You have reached the limit of {max} apps.",
+    "limitTitle": "App limit reached",
+    "verifyTitle": "Verify your email first",
+    "verifyRequired": "Verify your email address within 24 hours of signing up to add apps. Use the link we emailed you, or resend it from the banner at the top of the page.",
+    "empty": "You have not added any apps yet.",
+    "edit": "Edit",
+    "newTitle": "Add your app",
+    "editTitle": "Edit your app",
+    "submitted": "Your app was submitted and will appear once an admin approves it.",
+    "updated": "Your changes were submitted and will appear once an admin approves them.",
+    "backToList": "Back to my apps",
+    "remove": "Remove",
+    "removeConfirm": "Remove this app? It will be hidden until an admin reviews the removal."
+  },
+  "appStatus": {
+    "pending-create": "Pending approval",
+    "pending-update": "Update pending approval",
+    "pending-delete": "Removal pending",
+    "published": "Published",
+    "rejected": "Rejected",
+    "unlisted": "Unlisted",
+    "dead_link": "Dead link"
+  },
+  "forbidden": {
+    "title": "Access denied",
+    "description": "This area is only available to administrators.",
+    "backHome": "Back to home"
+  },
+  "auth": {
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "newPassword": "New password",
+      "currentPassword": "Current password",
+      "displayName": "Display name",
+      "avatarUrl": "Avatar URL (optional)",
+      "preferredLocale": "Preferred language"
+    },
+    "login": {
+      "title": "Sign in",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "google": "Continue with Google",
+      "forgot": "Forgot password?",
+      "noAccount": "New here?",
+      "registerLink": "Create an account",
+      "googleError": "Google sign-in did not complete. Please try again."
+    },
+    "register": {
+      "title": "Create account",
+      "submit": "Create account",
+      "submitting": "Creating account…",
+      "haveAccount": "Already have an account?",
+      "successMessage": "Account created. Check your email to verify your address, then sign in.",
+      "goToSignIn": "Go to sign in"
+    },
+    "verify": {
+      "title": "Verify email",
+      "verifying": "Verifying your email…",
+      "success": "Your email is verified.",
+      "failed": "This link is invalid or has expired.",
+      "backHome": "Back to home"
+    },
+    "forgot": {
+      "title": "Forgot password",
+      "description": "Enter your email and we will send you a reset link.",
+      "submit": "Send reset link",
+      "submitting": "Sending…",
+      "sent": "If an account exists for this email, a reset link is on its way."
+    },
+    "reset": {
+      "title": "Reset password",
+      "submit": "Set new password",
+      "submitting": "Saving…",
+      "success": "Your password has been changed. You can sign in now.",
+      "missingToken": "This reset link is missing its token.",
+      "requestNew": "Request a new reset link"
+    },
+    "account": {
+      "title": "Account",
+      "emailLabel": "Email",
+      "verified": "Verified",
+      "notVerified": "Not verified",
+      "profileTitle": "Profile",
+      "profileSave": "Save profile",
+      "profileSaved": "Profile saved.",
+      "passwordTitle": "Change password",
+      "passwordSubmit": "Change password",
+      "passwordSaved": "Password changed. Other sessions were signed out.",
+      "passwordFailed": "Could not change the password. Check your current password and try again."
+    },
+    "banner": {
+      "message": "Please verify your email address within 24 hours of signing up to keep adding apps.",
+      "resend": "Resend email",
+      "sent": "Verification email sent.",
+      "failed": "Could not send the email. Try again later.",
+      "dismiss": "Dismiss"
+    },
+    "errors": {
+      "required": "This field is required.",
+      "invalidEmail": "Enter a valid email address.",
+      "passwordTooShort": "Use at least 8 characters.",
+      "passwordMismatch": "Passwords do not match.",
+      "displayNameTooLong": "Use up to 80 characters.",
+      "avatarUrlInvalid": "Enter a valid http or https URL.",
+      "invalidCredentials": "Email or password is incorrect.",
+      "emailTaken": "An account with this email already exists.",
+      "tokenInvalid": "This link is invalid or has expired.",
+      "serverError": "Something went wrong. Please try again."
+    }
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "en": "English",
+    "he": "עברית"
+  },
+  "nav": {
+    "forYou": "For you"
+  },
+  "home": {
+    "featured": "Featured",
+    "noResults": "No apps match your search."
+  },
+  "categoryPage": {
+    "empty": "No apps in this category yet."
+  },
+  "appPage": {
+    "getItOnAppStore": "Get it on App Store",
+    "getItOnGooglePlay": "Get it on Google Play",
+    "openWebsite": "Open website",
+    "screenshots": "Screenshots",
+    "about": "About",
+    "categories": "Categories",
+    "tags": "Tags",
+    "vibe": "Vibe coding",
+    "vibeTools": "Tools",
+    "vibeModels": "Models",
+    "vibeStack": "Stack",
+    "vibeDb": "Database",
+    "buildTime": "Built in {hours} hours",
+    "createdAt": "Created on {date}",
+    "updatedAt": "Updated on {date}",
+    "pricing": "Pricing",
+    "pricingModel": {
+      "free": "Free",
+      "freemium": "Freemium",
+      "paid": "Paid",
+      "subscription": "Subscription"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "backHome": "Back to home"
+  },
+  "admin": {
+    "title": "Admin",
+    "subtitle": "Manage the catalog",
+    "addCategoryTitle": "Add category",
+    "addCategoryDesc": "Create a new category for the directory.",
+    "addAppTitle": "Add app",
+    "addAppDesc": "Publish a new vibe-coded app.",
+    "editAppTitle": "Edit app",
+    "manageAppsTitle": "Manage apps",
+    "manageAppsDesc": "Enable, disable and edit published apps.",
+    "backToAdmin": "Back to admin",
+    "apps": {
+      "title": "Apps",
+      "addNew": "Add app",
+      "empty": "No apps yet.",
+      "enable": "Enable",
+      "disable": "Disable",
+      "edit": "Edit",
+      "restore": "Restore",
+      "working": "Working…",
+      "filterLabel": "Status",
+      "filterAll": "All",
+      "delete": "Delete app",
+      "deleteConfirm": "Permanently delete this app from the database? This cannot be undone.",
+      "deleteFailed": "Delete failed. Please try again."
+    },
+    "form": {
+      "nameEn": "Name (English)",
+      "nameHe": "Name (Hebrew)",
+      "slug": "Slug",
+      "slugHelp": "Lowercase Latin letters, numbers and dashes.",
+      "icon": "Icon (emoji)",
+      "order": "Order",
+      "parentCategory": "Parent category (optional)",
+      "noParent": "None",
+      "submit": "Save",
+      "submitting": "Saving…",
+      "categoryCreated": "Category created successfully.",
+      "viewCategory": "View category",
+      "appCreated": "App published successfully.",
+      "appUpdated": "App updated successfully.",
+      "viewApp": "View app",
+      "serverError": "Something went wrong. Please try again.",
+      "mainLocale": "Main locale",
+      "translations": "Additional locales",
+      "localeCode": "Locale",
+      "addLocale": "Add locale",
+      "name": "Name",
+      "tagline": "Tagline",
+      "description": "Description",
+      "logoUrl": "Logo URL",
+      "screenshots": "Screenshots",
+      "screenshotUrl": "Screenshot URL",
+      "caption": "Caption (optional)",
+      "addScreenshot": "Add screenshot",
+      "browse": "Upload from computer",
+      "uploading": "Uploading…",
+      "uploadFailed": "Upload failed. Please try again.",
+      "remove": "Remove",
+      "links": "App links",
+      "platform": "Platform",
+      "platformIos": "iOS",
+      "platformAndroid": "Android",
+      "platformWeb": "Web",
+      "linkUrl": "URL",
+      "addLink": "Add link",
+      "primaryCategory": "Primary category",
+      "selectCategory": "Select a category",
+      "additionalCategories": "Additional categories",
+      "tags": "Tags (comma-separated)",
+      "pricingModel": "Pricing model",
+      "priceText": "Price text (optional)",
+      "vibeTools": "Vibe tools (comma-separated)",
+      "vibeModels": "AI models (comma-separated)",
+      "vibeStack": "Stack (comma-separated)",
+      "buildTimeHours": "Build time (hours)",
+      "errors": {
+        "required": "This field is required.",
+        "invalidSlug": "Use lowercase letters, numbers and dashes.",
+        "invalidUrl": "Enter a valid URL.",
+        "iosHost": "iOS links must be on apps.apple.com.",
+        "androidHost": "Android links must be on play.google.com.",
+        "slugTaken": "This slug is already taken.",
+        "duplicateLocale": "This locale is already used.",
+        "invalidNumber": "Enter a valid number."
+      }
+    }
+  },
+  "footer": {
+    "contact": "Contact",
+    "privacy": "Privacy policy",
+    "copyright": "© {year} TechThat. All rights reserved."
+  },
+  "contact": {
+    "title": "Contact us",
+    "description": "Send us a message and we will get back to you by email.",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message"
+    },
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "success": "Thanks! Your message was sent.",
+    "errors": {
+      "required": "This field is required.",
+      "nameTooLong": "Use up to 80 characters.",
+      "invalidEmail": "Enter a valid email address.",
+      "messageTooLong": "Use up to 5000 characters.",
+      "serverError": "Your message could not be sent. Please try again."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+# beanie 2.x calls MongoClient.append_metadata, which Motor's static method
+# tables don't recognize (treated as a DB name) -> pin beanie 1.x for now.
+beanie==1.29.0
+motor>=3.7
+pymongo>=4.14
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.0
+cloudinary>=1.40  # image uploads (app icons and screenshots)
+python-multipart>=0.0.9  # FastAPI multipart/form-data (file uploads)
+argon2-cffi>=23.1  # password hashing (argon2id)
+authlib>=1.3  # Google OAuth client with PKCE
+httpx>=0.27  # HTTP client used by Authlib
+pyjwt>=2.8  # access tokens and signed OAuth state cookie
+slowapi>=0.1.9  # rate limiting on auth endpoints
+google-play-scraper==1.2.7  # Google Play app details for the app loader (MIT, no deps)

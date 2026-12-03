@@ -1,0 +1,14 @@
+// Collection: auth_tokens
+// Indexes:
+//   - unique: token_hash
+//   - (user_id, type)
+//   - TTL: expires_at (expireAfterSeconds=0)
+{
+  _id: ObjectId,
+  user_id: ObjectId,                    // reference -> users._id
+  type: "verify_email",                 // verify_email | reset_password
+  token_hash: "sha256 hex",             // raw token is only sent by email
+  expires_at: ISODate,
+  used_at: null,                        // ISODate once consumed (single use)
+  created_at: ISODate
+}

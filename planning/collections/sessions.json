@@ -1,0 +1,15 @@
+// Collection: sessions
+// Indexes:
+//   - unique: refresh_token_hash
+//   - (family_id)
+//   - (user_id)
+//   - TTL: expires_at (expireAfterSeconds=0)
+{
+  _id: ObjectId,
+  user_id: ObjectId,                    // reference -> users._id
+  family_id: "3f9c...",                 // shared by every token rotated from one login
+  refresh_token_hash: "sha256 hex",     // raw token lives only in the HttpOnly cookie
+  expires_at: ISODate,
+  revoked_at: null,                     // ISODate once rotated, logged out, or revoked
+  created_at: ISODate
+}

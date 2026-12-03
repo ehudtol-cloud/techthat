@@ -1,0 +1,56 @@
+// Collection: apps
+// Indexes:
+//   - unique: slug
+//   - (status, primaryCategoryId)
+//   - (status, categoryIds)
+//   - (status, featured, -publishedAt)
+//   - owner_id
+{
+  _id: ObjectId,
+  slug: "budget-buddy",                 // unique, Latin chars, used in URLs (shared across locales)
+  name: "Budget Buddy",                 // brand name, not localized
+  tagline: { en: "Track spending with a chat", he: "מעקב הוצאות בצ'אט" },  // short, for cards; he optional -> en fallback
+  description: { en: "Longer markdown text...", he: "טקסט ארוך..." },
+  icon: { url: "https://cdn.../icon.png", publicId: null, alt: "..." },  // publicId reserved for Cloudinary swap
+  screenshots: [
+    { url: "https://cdn.../1.png", publicId: null, caption: "Home screen", order: 1 }
+  ],
+  videoUrl: "https://youtube.com/...",  // optional
+
+  // Outbound links: the heart of the store
+  links: [
+    { platform: "ios",     url: "https://apps.apple.com/app/id123", verified: true },
+    { platform: "android", url: "https://play.google.com/store/apps/details?id=com.x", verified: true },
+    { platform: "web",     url: "https://budgetbuddy.app", verified: false }
+  ],
+  platforms: ["ios", "android", "web"],  // denormalized from links for fast filtering
+
+  creator_id: ObjectId | null,          // reference -> users._id; the user who built the app
+  owner_id: ObjectId | null,            // reference -> users._id; the user allowed to edit the app (non-admins limited to 3)
+  categoryIds: [ObjectId],
+  primaryCategoryId: ObjectId,
+  tags: ["finance", "ai", "mobile"],
+
+  // Vibe-coding specifics
+  vibe: {
+    tools: ["Cursor", "Claude Code", "Lovable"],
+    models: ["Claude Sonnet", "GPT-4o"],   // LLMs used
+    db: ["mongoDB"],
+    stack: ["React", "python"],
+    buildTimeHours: 40,                    // optional
+    description: "How I built it...",      // optional
+    promptsUrl: "https://github.com/..."   // optional transparency
+  },
+
+  pricing: { model: "free" | "freemium" | "paid" | "subscription", priceText: "$4.99/mo" },
+  languages: ["en", "he"],              // languages the APP itself supports
+  targetAudience: "children",           // optional
+  status: "pending" | "published" | "rejected" | "unlisted" | "dead_link",  // draft default: published
+  featured: false,
+  lastLinkCheckAt: ISODate,             // optional; link-health job (post-draft)
+
+  createdAt: ISODate,
+  updatedAt: ISODate,
+  publishedAt: ISODate,
+  submittedBy: null                     // users._id of the submitter; null for seeded apps
+}

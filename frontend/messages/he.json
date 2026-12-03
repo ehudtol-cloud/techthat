@@ -1,0 +1,287 @@
+{
+  "header": {
+    "siteName": "TechThat",
+    "searchPlaceholder": "חיפוש אפליקציות",
+    "signIn": "התחברות",
+    "register": "הרשמה",
+    "account": "החשבון שלי",
+    "admin": "ניהול",
+    "signOut": "התנתקות",
+    "myApps": "האפליקציות שלי",
+    "greeting": "שלום, <userName>{name}</userName>",
+    "pendingApps": "{count, plural, one {אפליקציה אחת ממתינה לאישור} two {שתי אפליקציות ממתינות לאישור} other {# אפליקציות ממתינות לאישור}}"
+  },
+  "myApps": {
+    "title": "האפליקציות שלי",
+    "subtitle": "אפליקציות שבניתם. אפליקציה חדשה תופיע לכולם לאחר אישור מנהל.",
+    "countLabel": "{count} מתוך {max} אפליקציות",
+    "addNew": "הוספת אפליקציה",
+    "limitReached": "הגעתם למגבלה של {max} אפליקציות.",
+    "limitTitle": "הגעתם למגבלת האפליקציות",
+    "verifyTitle": "נא לאמת את האימייל תחילה",
+    "verifyRequired": "כדי להוסיף אפליקציות יש לאמת את כתובת האימייל תוך 24 שעות מההרשמה. ניתן להשתמש בקישור שנשלח אליכם, או לשלוח אותו מחדש מהפס שבראש הדף.",
+    "empty": "עדיין לא הוספתם אפליקציות.",
+    "edit": "עריכה",
+    "newTitle": "הוספת האפליקציה שלכם",
+    "editTitle": "עריכת האפליקציה שלכם",
+    "submitted": "האפליקציה נשלחה ותופיע לאחר אישור מנהל.",
+    "updated": "השינויים נשלחו ויופיעו לאחר אישור מנהל.",
+    "backToList": "חזרה לאפליקציות שלי",
+    "remove": "הסרה",
+    "removeConfirm": "להסיר את האפליקציה? היא תוסתר עד שמנהל יבדוק את ההסרה."
+  },
+  "appStatus": {
+    "pending-create": "ממתינה לאישור",
+    "pending-update": "עדכון ממתין לאישור",
+    "pending-delete": "הסרה ממתינה",
+    "published": "מפורסמת",
+    "rejected": "נדחתה",
+    "unlisted": "לא מוצגת",
+    "dead_link": "קישור שבור"
+  },
+  "forbidden": {
+    "title": "הגישה נדחתה",
+    "description": "אזור זה זמין למנהלים בלבד.",
+    "backHome": "חזרה לדף הבית"
+  },
+  "auth": {
+    "fields": {
+      "email": "אימייל",
+      "password": "סיסמה",
+      "confirmPassword": "אימות סיסמה",
+      "newPassword": "סיסמה חדשה",
+      "currentPassword": "סיסמה נוכחית",
+      "displayName": "שם תצוגה",
+      "avatarUrl": "כתובת תמונת פרופיל (רשות)",
+      "preferredLocale": "שפה מועדפת"
+    },
+    "login": {
+      "title": "התחברות",
+      "submit": "התחברות",
+      "submitting": "מתחבר…",
+      "google": "המשך עם Google",
+      "forgot": "שכחתי סיסמה",
+      "noAccount": "משתמש חדש?",
+      "registerLink": "יצירת חשבון",
+      "googleError": "התחברות עם Google לא הושלמה. נסו שוב."
+    },
+    "register": {
+      "title": "יצירת חשבון",
+      "submit": "יצירת חשבון",
+      "submitting": "יוצר חשבון…",
+      "haveAccount": "כבר יש לכם חשבון?",
+      "successMessage": "החשבון נוצר. בדקו את האימייל לאימות הכתובת, ואז התחברו.",
+      "goToSignIn": "מעבר להתחברות"
+    },
+    "verify": {
+      "title": "אימות אימייל",
+      "verifying": "מאמת את האימייל…",
+      "success": "האימייל אומת.",
+      "failed": "הקישור אינו תקין או שפג תוקפו.",
+      "backHome": "חזרה לדף הבית"
+    },
+    "forgot": {
+      "title": "שכחתי סיסמה",
+      "description": "הזינו את האימייל ונשלח אליכם קישור לאיפוס.",
+      "submit": "שליחת קישור לאיפוס",
+      "submitting": "שולח…",
+      "sent": "אם קיים חשבון עבור כתובת זו, קישור לאיפוס בדרך אליכם."
+    },
+    "reset": {
+      "title": "איפוס סיסמה",
+      "submit": "הגדרת סיסמה חדשה",
+      "submitting": "שומר…",
+      "success": "הסיסמה שונתה. אפשר להתחבר כעת.",
+      "missingToken": "לקישור האיפוס חסר אסימון.",
+      "requestNew": "בקשת קישור איפוס חדש"
+    },
+    "account": {
+      "title": "החשבון שלי",
+      "emailLabel": "אימייל",
+      "verified": "מאומת",
+      "notVerified": "לא מאומת",
+      "profileTitle": "פרופיל",
+      "profileSave": "שמירת פרופיל",
+      "profileSaved": "הפרופיל נשמר.",
+      "passwordTitle": "שינוי סיסמה",
+      "passwordSubmit": "שינוי סיסמה",
+      "passwordSaved": "הסיסמה שונתה. שאר ההתחברויות נותקו.",
+      "passwordFailed": "לא ניתן לשנות את הסיסמה. בדקו את הסיסמה הנוכחית ונסו שוב."
+    },
+    "banner": {
+      "message": "נא לאמת את כתובת האימייל שלכם תוך 24 שעות מההרשמה כדי להמשיך להוסיף אפליקציות.",
+      "resend": "שליחה מחדש של האימייל",
+      "sent": "האימייל לאימות נשלח.",
+      "failed": "לא ניתן לשלוח את האימייל. נסו שוב מאוחר יותר.",
+      "dismiss": "סגירה"
+    },
+    "errors": {
+      "required": "שדה זה נדרש.",
+      "invalidEmail": "הזינו כתובת אימייל תקינה.",
+      "passwordTooShort": "השתמשו בלפחות 8 תווים.",
+      "passwordMismatch": "הסיסמאות אינן זהות.",
+      "displayNameTooLong": "השתמשו עד 80 תווים.",
+      "avatarUrlInvalid": "הזינו כתובת http או https תקינה.",
+      "invalidCredentials": "האימייל או הסיסמה שגויים.",
+      "emailTaken": "כבר קיים חשבון עם כתובת אימייל זו.",
+      "tokenInvalid": "הקישור אינו תקין או שפג תוקפו.",
+      "serverError": "משהו השתבש. נסו שוב."
+    }
+  },
+  "languageSwitcher": {
+    "label": "שפה",
+    "en": "English",
+    "he": "עברית"
+  },
+  "nav": {
+    "forYou": "בשבילך"
+  },
+  "home": {
+    "featured": "מומלצים",
+    "noResults": "לא נמצאו אפליקציות התואמות את החיפוש."
+  },
+  "categoryPage": {
+    "empty": "עדיין אין אפליקציות בקטגוריה הזו."
+  },
+  "appPage": {
+    "getItOnAppStore": "הורדה מ-App Store",
+    "getItOnGooglePlay": "הורדה מ-Google Play",
+    "openWebsite": "פתיחת האתר",
+    "screenshots": "צילומי מסך",
+    "about": "אודות",
+    "categories": "קטגוריות",
+    "tags": "תגיות",
+    "vibe": "וייב-קודינג",
+    "vibeTools": "כלים",
+    "vibeModels": "מודלים",
+    "vibeStack": "סטאק",
+    "vibeDb": "מסד נתונים",
+    "buildTime": "נבנה תוך {hours} שעות",
+    "createdAt": "נוצר בתאריך {date}",
+    "updatedAt": "עודכן בתאריך {date}",
+    "pricing": "תמחור",
+    "pricingModel": {
+      "free": "חינם",
+      "freemium": "חינמי עם רכישות",
+      "paid": "בתשלום",
+      "subscription": "מנוי"
+    }
+  },
+  "notFound": {
+    "title": "הדף לא נמצא",
+    "description": "הדף שחיפשת אינו קיים.",
+    "backHome": "חזרה לדף הבית"
+  },
+  "admin": {
+    "title": "ניהול",
+    "subtitle": "ניהול הקטלוג",
+    "addCategoryTitle": "הוספת קטגוריה",
+    "addCategoryDesc": "יצירת קטגוריה חדשה לספרייה.",
+    "addAppTitle": "הוספת אפליקציה",
+    "addAppDesc": "פרסום אפליקציית וייב-קוד חדשה.",
+    "editAppTitle": "עריכת אפליקציה",
+    "manageAppsTitle": "ניהול אפליקציות",
+    "manageAppsDesc": "הפעלה, השבתה ועריכה של אפליקציות.",
+    "backToAdmin": "חזרה לניהול",
+    "apps": {
+      "title": "אפליקציות",
+      "addNew": "הוספת אפליקציה",
+      "empty": "אין אפליקציות עדיין.",
+      "enable": "הפעלה",
+      "disable": "השבתה",
+      "edit": "עריכה",
+      "restore": "שחזור",
+      "working": "מעבד…",
+      "filterLabel": "סטטוס",
+      "filterAll": "הכול",
+      "delete": "מחיקת אפליקציה",
+      "deleteConfirm": "למחוק את האפליקציה מבסיס הנתונים לצמיתות? לא ניתן לבטל פעולה זו.",
+      "deleteFailed": "המחיקה נכשלה. נסו שוב."
+    },
+    "form": {
+      "nameEn": "שם (אנגלית)",
+      "nameHe": "שם (עברית)",
+      "slug": "סלאג",
+      "slugHelp": "אותיות לטיניות קטנות, מספרים ומקפים.",
+      "icon": "אייקון (אימוג׳י)",
+      "order": "סדר",
+      "parentCategory": "קטגוריית אב (אופציונלי)",
+      "noParent": "ללא",
+      "submit": "שמירה",
+      "submitting": "שומר…",
+      "categoryCreated": "הקטגוריה נוצרה בהצלחה.",
+      "viewCategory": "צפייה בקטגוריה",
+      "appCreated": "האפליקציה פורסמה בהצלחה.",
+      "appUpdated": "האפליקציה עודכנה בהצלחה.",
+      "viewApp": "צפייה באפליקציה",
+      "serverError": "משהו השתבש. נסו שוב.",
+      "mainLocale": "שפה ראשית",
+      "translations": "שפות נוספות",
+      "localeCode": "שפה",
+      "addLocale": "הוספת שפה",
+      "name": "שם",
+      "tagline": "כותרת משנה",
+      "description": "תיאור",
+      "logoUrl": "כתובת לוגו (URL)",
+      "screenshots": "צילומי מסך",
+      "screenshotUrl": "כתובת צילום מסך",
+      "caption": "כיתוב (אופציונלי)",
+      "addScreenshot": "הוספת צילום מסך",
+      "browse": "העלאה מהמחשב",
+      "uploading": "מעלה…",
+      "uploadFailed": "ההעלאה נכשלה. נסו שוב.",
+      "remove": "הסרה",
+      "links": "קישור לאפליקציה",
+      "platform": "פלטפורמה",
+      "platformIos": "iOS",
+      "platformAndroid": "Android",
+      "platformWeb": "אתר",
+      "linkUrl": "כתובת URL",
+      "addLink": "הוספת קישור",
+      "primaryCategory": "קטגוריה ראשית",
+      "selectCategory": "בחירת קטגוריה",
+      "additionalCategories": "קטגוריות נוספות",
+      "tags": "תגיות (מופרדות בפסיקים)",
+      "pricingModel": "מודל תמחור",
+      "priceText": "טקסט מחיר (אופציונלי)",
+      "vibeTools": "כלי וייב (מופרדים בפסיקים)",
+      "vibeModels": "מודלי AI (מופרדים בפסיקים)",
+      "vibeStack": "סטאק (מופרד בפסיקים)",
+      "buildTimeHours": "זמן בנייה (שעות)",
+      "errors": {
+        "required": "שדה חובה.",
+        "invalidSlug": "יש להשתמש באותיות קטנות, מספרים ומקפים.",
+        "invalidUrl": "יש להזין כתובת תקינה.",
+        "iosHost": "קישורי iOS חייבים להיות ב-apps.apple.com.",
+        "androidHost": "קישורי Android חייבים להיות ב-play.google.com.",
+        "slugTaken": "הסלאג הזה כבר תפוס.",
+        "duplicateLocale": "השפה הזו כבר בשימוש.",
+        "invalidNumber": "יש להזין מספר תקין."
+      }
+    }
+  },
+  "footer": {
+    "contact": "יצירת קשר",
+    "privacy": "מדיניות הפרטים",
+    "copyright": "© {year} TechThat. כל הזכויות שמורות."
+  },
+  "contact": {
+    "title": "יצירת קשר",
+    "description": "שלחו לנו הודעה ונחזור אליכם באימייל.",
+    "fields": {
+      "name": "שם",
+      "email": "אימייל",
+      "message": "הודעה"
+    },
+    "submit": "שליחת הודעה",
+    "submitting": "שולח…",
+    "success": "תודה! ההודעה נשלחה.",
+    "errors": {
+      "required": "שדה זה נדרש.",
+      "nameTooLong": "השתמשו עד 80 תווים.",
+      "invalidEmail": "הזינו כתובת אימייל תקינה.",
+      "messageTooLong": "השתמשו עד 5000 תווים.",
+      "serverError": "לא ניתן לשלוח את ההודעה. נסו שוב."
+    }
+  }
+}

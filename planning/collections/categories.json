@@ -1,0 +1,15 @@
+// Collection: categories
+// Indexes:
+//   - unique: slug
+//   - (status, order)
+{
+  _id: ObjectId,
+  slug: "games",                      // unique, Latin chars, used in /[locale]/category/[slug]
+  name: { en: "Games", he: "משחקים" },  // he optional -> en fallback
+  icon: "🎮",                         // emoji
+  order: 1,                           // sort order in the category bar / home rows
+  parentId: null,                     // optional ObjectId -> categories._id for sub-categories
+  status: "active",                   // active | hidden
+  createdAt: ISODate,
+  updatedAt: ISODate
+}

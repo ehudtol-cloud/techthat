@@ -1,0 +1,35 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: vibedir-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: vibedir
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: vibedir-mailpit
+    restart: unless-stopped
+    ports:
+      - "1025:1025"  # SMTP
+      - "8025:8025"  # web UI
+
+  mongo-express:
+    image: mongo-express:latest
+    container_name: vibedir-mongo-express
+    restart: unless-stopped
+    profiles: ["tools"]
+    ports:
+      - "8081:8081"
+    environment:
+      ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:

@@ -1,0 +1,12 @@
+// Collection: auth_identities
+// Indexes:
+//   - unique: (provider, provider_user_id)
+//   - (user_id)
+{
+  _id: ObjectId,
+  user_id: ObjectId,                    // reference -> users._id
+  provider: "password",                 // password | google
+  provider_user_id: "dana@example.com", // normalized email for password; Google sub for google
+  password_hash: "$argon2id$...",       // password provider only
+  created_at: ISODate
+}
